@@ -1,0 +1,10 @@
+doc_id,party,direction,invoice_number,invoice_date,due_date,amount,currency,approved,note
+INV-EX-001,Northwind Supplies,payable,NW-2291,2026-12-01,2026-12-31,1240.50,USD,no,Office supplies restock
+INV-EX-002,Northwind Supplies,payable,NW-2291,2026-12-01,2026-12-31,1240.50,USD,yes,Rescan of NW-2291 from inbox
+INV-EX-003,Brightline IT,payable,BL-8842,2026-12-02,2026-12-16,320.00,USD,yes,Monthly IT support
+INV-EX-004,City Power Co,payable,CP-1190,2026-12-03,2026-12-20,88.75,USD,,Utility bill December
+INV-EX-005,Acme Retail LLC,receivable,AR-5501,2026-12-04,2027-01-03,2500.00,USD,yes,December retainer
+INV-EX-006,Acme Retail LLC,receivable,AR-5502,2026-12-05,2027-01-04,1800.00,USD,true,Website setup project
+INV-EX-007,Northwind Supplies,payable,NW-2291B,2026-12-01,2026-12-31,1240.50,USD,yes,OCR misread of NW-2291
+INV-EX-008,Blue Ocean Marketing,payable,BM-3320,2026-12-07,2027-01-06,475.25,USD,yes,Ad campaign November
+INV-EX-009,City Power Co,payable,CP-1191,2026-12-08,2026-12-22,abc,USD,yes,Scanned copy unreadable amount
