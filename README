@@ -1,0 +1,9 @@
+### PMC Workflows
+
+Local-first, zero-dependency Python workflow packs for solo bookkeepers and small clinics. Everything runs 100% offline on standard Python 3—no cloud uploads, no API keys, and no recurring SaaS fees.
+
+#### Featured Toolkit
+- **SMB Automation Blueprint Pack (v1.0.0):** Offline Xero/QuickBooks CSV invoice triage (duplicate detection, missing fields, outlier flagging) and clinic patient appointment/no-show reminder drafting.
+  - **Free Sample Inputs & Outputs (GitHub):** [pmcworkflows/smb-automation-samples](https://github.com/pmcworkflows/smb-automation-samples)
+  - **Free Sample Pack ($0+ on Gumroad):** [pmcworkflow.gumroad.com/l/smb-automation-samples](https://pmcworkflow.gumroad.com/l/smb-automation-samples)
+  - **Full Runnable Pack ($19):** [pmcworkflow.gumroad.com/l/smb-automation-pack](https://pmcworkflow.gumroad.com/l/smb-automation-pack)
